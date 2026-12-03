@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umzug: Strom, Gas, Internet</title>
+<meta name="description" content="Umzug in Deutschland: Was passiert mit Strom, Gas und Internet? Fristen, Checkliste und Tarifvergleich für die neue Wohnung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ruhig, klar, hilfsbereit – wie ein guter Nachbar mit Checkliste
+   IDEA: beschriftete Umzugskartons – jedes Thema ist ein Karton mit Etikett
+   PICTURE: gestapelte Kartons „Strom“, „Gas“, „Internet“ mit Klebeband
+   COLOUR and TYPE: Kartonbraun, Tinte, Klebeband-Gelb; Barlow Condensed + Inter
+   LAYOUT: Kartonband oben, Zeitplan als Liste mit großen Zeitmarken, drei Themenkartons, Pflichtseiten unten */
+:root{color-scheme:light dark;--bg:light-dark(#f5f9fb,#0c1519);--ink:light-dark(#141a22,#eef2f7);--soft:light-dark(#4e5867,#a9b4c4);--kraft:light-dark(#0b6f86,#0c5f73);--kraft2:light-dark(#08566a,#45a3bd);--tape:#f2c230;--card:light-dark(#ffffff,#13212a);--line:light-dark(#d4e5ec,#233c48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(36px,5.5vw,56px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:24px}
+p{max-width:68ch;margin:0 0 1em}a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.draft{background:var(--tape);color:#1c1a16;font-size:14px;padding:8px max(5vw,16px);text-align:center}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:700 26px "Barlow Condensed",sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{width:28px;height:28px}
+nav ul{display:flex;gap:4px 18px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{text-decoration:underline;text-decoration-color:var(--tape);text-decoration-thickness:3px}
+</style>
+<div class="draft">Entwurf – die Vergleichsrechner werden noch eingesetzt.</div>
+<nav><div class="wrap">
+  <a class="logo" href="#start"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 11 16 5l12 6v14l-12 6-12-6z" fill="var(--kraft)"/><path d="M4 11l12 6 12-6M16 17v14" stroke="var(--kraft2)" stroke-width="2" fill="none"/><path d="M10 8l12 6v4" stroke="var(--tape)" stroke-width="3" fill="none"/></svg>umzug-strom-gas.de</a>
+  <ul><li><a href="#checkliste">Checkliste</a></li><li><a href="#strom">Strom</a></li><li><a href="#gas">Gas</a></li><li><a href="#internet">Internet</a></li></ul>
+</div></nav>
+
+<style>
+.hero{background:var(--kraft);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero p{font-size:19px}
+.hero .note{font-size:14px;opacity:.85}
+.btn{display:inline-block;background:#fff;color:#08566a;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:6px;min-height:44px;margin:6px 8px 6px 0}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn:focus-visible{outline:3px solid var(--tape);outline-offset:2px}
+.boxes{width:100%;height:auto;display:block;max-height:420px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.boxes{max-height:280px}}
+</style>
+<header class="band hero" id="start"><div class="wrap">
+  <div>
+    <h1>Sie ziehen um? Strom, Gas und Internet ziehen mit.</h1>
+    <p>Ein Umzug beendet Ihre Verträge nicht von selbst. Hier steht kurz und verständlich, was mit Ihren bisherigen Verträgen passiert, welche Fristen gelten und wie Sie für die neue Wohnung einen günstigen Tarif finden.</p>
+    <a class="btn" href="#checkliste">Zur Umzugs-Checkliste</a><a class="btn alt" href="#strom">Strom und Gas</a><a class="btn alt" href="#internet">Internet</a>
+    <p class="note">Hinweis: Diese Seite enthält Partnerlinks. Schließen Sie darüber einen Vertrag ab, erhalten wir eine Provision. Für Sie ändert sich am Preis nichts.</p>
+  </div>
+  <svg class="boxes" viewBox="0 0 440 380" role="img" aria-label="Gestapelte Umzugskartons mit den Etiketten Strom, Gas und Internet">
+    <defs>
+      <g id="box"><path d="M0 40 90 0l90 40v110l-90 40L0 150z" fill="#ffffff"/><path d="M90 80 180 40v110l-90 40z" fill="#c2e0ea"/><path d="M0 40l90 40 90-40L90 0z" fill="#eaf5f9"/><path d="M45 20l90 40v14l-90-40z" fill="#f2c230"/><path d="M90 80v110" stroke="#9fc8d6" stroke-width="2"/></g>
+    </defs>
+    <ellipse cx="220" cy="360" rx="200" ry="16" fill="#000" opacity=".12"/>
+    <g font-family="Barlow Condensed,sans-serif" font-weight="700" fill="#ffffff" text-anchor="middle">
+      <g transform="translate(20,165)"><use href="#box"/><g transform="translate(8,72) skewY(24)"><rect width="74" height="30" rx="3" fill="#08566a"/><text x="37" y="23" font-size="22">STROM</text></g></g>
+      <g transform="translate(220,165)"><use href="#box"/><g transform="translate(8,72) skewY(24)"><rect width="74" height="30" rx="3" fill="#08566a"/><text x="37" y="23" font-size="22">GAS</text></g></g>
+      <g transform="translate(120,30)"><use href="#box"/><g transform="translate(8,72) skewY(24)"><rect width="74" height="30" rx="3" fill="#08566a"/><text x="37" y="21" font-size="15">INTERNET</text></g></g>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+.timeline{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0}
+.timeline li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:20px;padding:20px 0;border-top:2px solid var(--line)}
+.when{font:700 26px/1.1 "Barlow Condensed",sans-serif}
+.when small{display:block;font:600 14px Inter,sans-serif;color:var(--soft);margin-top:4px}
+.timeline ul{margin:0;padding-left:1.2em}.timeline ul li{display:list-item;border:0;padding:3px 0}
+.tag{display:inline-block;font-size:13px;font-weight:600;background:var(--tape);color:#1c1a16;border-radius:3px;padding:0 6px;margin-right:6px}
+@media(max-width:600px){.timeline li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band" id="checkliste"><div class="wrap">
+  <h2>Umzugs-Checkliste für Strom, Gas und Internet</h2>
+  <p>Die wichtigsten Schritte in der richtigen Reihenfolge. Wer früh anfängt, zahlt nicht doppelt und sitzt am Einzugstag nicht ohne Internet da.</p>
+  <ol class="timeline">
+    <li><div class="when">8 bis 6 Wochen vorher<small>spätestens 6 Wochen vor dem Auszug</small></div><div><ul>
+      <li><span class="tag">Strom</span><span class="tag">Gas</span>Anbieter über den Umzug informieren. Entscheiden: Vertrag mitnehmen oder wegen Umzug kündigen (Frist: 6 Wochen).</li>
+      <li><span class="tag">Strom</span><span class="tag">Gas</span>Wer wechseln will, schließt jetzt den neuen Vertrag für die neue Adresse ab, damit die Belieferung direkt am Einzugstag beginnt.</li>
+      <li><span class="tag">Internet</span>Prüfen, ob Ihr Anbieter an der neuen Adresse die gleiche Leistung liefern kann, und den Umzug dort melden.</li>
+    </ul></div></li>
+    <li><div class="when">4 bis 5 Wochen vorher<small>mindestens 1 Monat vor dem Auszug</small></div><div><ul>
+      <li><span class="tag">Internet</span>Kann Ihr Anbieter am neuen Wohnort nicht liefern: Vertrag mit einem Monat Frist kündigen und einen neuen Tarif für die neue Wohnung abschließen.</li>
+      <li><span class="tag">Internet</span>Mit dem neuen oder bisherigen Anbieter einen festen Tag für die Freischaltung vereinbaren.</li>
+    </ul></div></li>
+    <li><div class="when">Am Umzugstag</div><div><ul>
+      <li><span class="tag">Strom</span><span class="tag">Gas</span>Zählerstände und Zählernummern notieren oder fotografieren, in der alten <em>und</em> in der neuen Wohnung.</li>
+      <li><span class="tag">Strom</span><span class="tag">Gas</span>Die Werte an den bisherigen und den neuen Anbieter weitergeben.</li>
+    </ul></div></li>
+    <li><div class="when">Nach dem Einzug</div><div><ul>
+      <li><span class="tag">Strom</span><span class="tag">Gas</span>Wer noch keinen Vertrag hat, wird automatisch vom örtlichen Grundversorger beliefert. Das ist oft teurer. Ein Wechsel ist jederzeit möglich, Grundversorgung lässt sich mit zwei Wochen Frist kündigen.</li>
+    </ul></div></li>
+  </ol>
+</div></section>
+
+<style>
+.topic{border-top:8px solid var(--kraft)}
+.topic .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+.ways{display:grid;gap:12px;margin:8px 0 18px}
+.way{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.way h3{font-size:22px;margin-bottom:.2em}.way p{margin:0}
+.calc{position:sticky;top:90px;background:var(--card);border:2px dashed var(--kraft2);border-radius:10px;padding:22px;min-height:260px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.calc strong{font:700 26px "Barlow Condensed",sans-serif}
+.calc .ph{font-size:14px;color:var(--soft)}.btn.go{background:var(--kraft);color:#fff;align-self:flex-start}
+.fine{font-size:14px;color:var(--soft)}
+@media(max-width:860px){.topic .wrap{grid-template-columns:1fr}.calc{position:static;min-height:180px}}
+</style>
+<section class="band topic" id="strom"><div class="wrap">
+  <div>
+    <h2>Strom beim Umzug: mitnehmen, kündigen oder wechseln</h2>
+    <p>Ihr Stromvertrag läuft nach dem Umzug nicht einfach aus. Sie haben drei Möglichkeiten:</p>
+    <div class="ways">
+      <div class="way"><h3>1. Vertrag mitnehmen</h3><p>Sie melden den Umzug Ihrem Anbieter und nehmen den Vertrag in die neue Wohnung mit. Sinnvoll, wenn Ihr Tarif günstig ist.</p></div>
+      <div class="way"><h3>2. Wegen Umzug kündigen</h3><p>Als Haushaltskunde dürfen Sie bei einem Wohnsitzwechsel außerordentlich kündigen, mit einer Frist von <strong>sechs Wochen</strong>, zum Auszug oder zu einem späteren Tag. Geben Sie in der Kündigung Ihre neue Adresse an. Ausnahme: Bietet Ihr Anbieter Ihnen innerhalb von zwei Wochen schriftlich an, Sie an der neuen Adresse zu den bisherigen Bedingungen weiter zu beliefern, gilt das Kündigungsrecht nicht.</p></div>
+      <div class="way"><h3>3. Aus der Grundversorgung wechseln</h3><p>Sind Sie in der Grundversorgung, können Sie jederzeit mit zwei Wochen Frist kündigen. Der Umzug ist ein guter Anlass, in einen günstigeren Tarif zu wechseln.</p></div>
+    </div>
+    <p class="fine">Rechtsgrundlage: § 41b Abs. 5 Energiewirtschaftsgesetz (EnWG). Keine Rechtsberatung, im Einzelfall gelten Ihre Vertragsbedingungen.</p>
+  </div>
+  <aside class="calc" aria-label="Stromvergleich"><strong>Stromtarif für die neue Wohnung finden</strong><p>Postleitzahl und Verbrauch eingeben und Tarife vergleichen.</p><a class="btn go" href="https://a.check24.net/misc/click.php?pid=1180089&amp;aid=18&amp;deep=stromanbieter-wechseln&amp;cat=1" rel="sponsored nofollow noopener" target="_blank">Strompreise vergleichen</a><p class="ph">Sie werden zum Vergleich von CHECK24 weitergeleitet.</p></aside>
+</div></section>
+
+<section class="band topic" id="gas"><div class="wrap">
+  <div>
+    <h2>Gas beim Umzug: dieselben Regeln wie beim Strom</h2>
+    <p>Für Gasverträge gilt dasselbe Gesetz wie für Strom. Auch hier können Sie den Vertrag mitnehmen, bei einem Umzug mit <strong>sechs Wochen</strong> Frist kündigen oder aus der Grundversorgung mit zwei Wochen Frist wechseln.</p>
+    <div class="ways">
+      <div class="way"><h3>Gibt es in der neuen Wohnung überhaupt Gas?</h3><p>Fragen Sie Vermieter oder Verkäufer, ob die Wohnung mit Gas heizt oder kocht und ob die Heizkosten über die Nebenkosten laufen. Dann brauchen Sie oft gar keinen eigenen Gasvertrag.</p></div>
+      <div class="way"><h3>Zählerstand nicht vergessen</h3><p>Den Gaszähler am Umzugstag in beiden Wohnungen ablesen oder fotografieren. Das schützt vor falschen Abrechnungen.</p></div>
+    </div>
+    <p class="fine">Rechtsgrundlage: § 41b Abs. 5 EnWG. Keine Rechtsberatung.</p>
+  </div>
+  <aside class="calc" aria-label="Gasvergleich"><strong>Gastarif für die neue Wohnung finden</strong><p>Postleitzahl und Verbrauch eingeben und Tarife vergleichen.</p><p class="ph">Hier erscheint der Gasrechner.</p></aside>
+</div></section>
+
+<section class="band topic" id="internet"><div class="wrap">
+  <div>
+    <h2>Internet beim Umzug: Der Vertrag zieht mit, wenn es geht</h2>
+    <div class="ways">
+      <div class="way"><h3>Anbieter liefert am neuen Wohnort</h3><p>Dann muss er die vereinbarte Leistung an der neuen Adresse erbringen, und Laufzeit und Bedingungen bleiben gleich. Für den Umzug darf er ein angemessenes Entgelt verlangen, aber nicht mehr als für einen neuen Anschluss.</p></div>
+      <div class="way"><h3>Anbieter liefert dort nicht</h3><p>Dann können Sie mit einer Frist von <strong>einem Monat</strong> kündigen, zum Auszug oder zu einem späteren Tag. Kündigen Sie also mindestens einen Monat vor dem Umzug, dann zahlen Sie nicht über den Auszug hinaus.</p></div>
+      <div class="way"><h3>Früh prüfen lohnt sich</h3><p>Fragen Sie Ihren Anbieter möglichst früh, ob er an der neuen Adresse die gleiche Geschwindigkeit liefern kann. Für die Freischaltung vereinbaren Sie einen festen Tag.</p></div>
+    </div>
+    <p class="fine">Rechtsgrundlage: § 60 Telekommunikationsgesetz (TKG). Keine Rechtsberatung.</p>
+  </div>
+  <aside class="calc" aria-label="Internetvergleich"><strong>Internettarif für die neue Adresse finden</strong><p>Verfügbare DSL-, Kabel- und Glasfasertarife an der neuen Adresse vergleichen.</p><p class="ph">Hier erscheint der Internetrechner.</p></aside>
+</div></section>
+
+<style>
+.legal{background:var(--card);border-top:1px solid var(--line)}
+.legal .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px}
+.legal h2{font-size:30px}.legal p,.legal li{font-size:15px}
+.blank{display:inline-block;min-width:14em;border-bottom:1px solid var(--soft);color:var(--soft)}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+<section class="band legal"><div class="wrap">
+  <div id="impressum">
+    <h2>Impressum</h2>
+    <p>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</p>
+    <p>Thomas Jäger<br>Av. Colon 149<br>03191 Torre de la Horadada (Alicante)<br>Spanien</p>
+    <p>E-Mail: 11jmot11@gmail.com</p>
+    <p>Verantwortlich für den Inhalt: Thomas Jäger, Anschrift wie oben.</p>
+  </div>
+  <div id="datenschutz">
+    <h2>Datenschutz</h2>
+    <p><strong>Verantwortlicher:</strong> Thomas Jäger, Anschrift siehe Impressum.</p>
+    <p><strong>Hosting:</strong> Beim Aufruf dieser Seite verarbeitet der Hosting-Anbieter technisch notwendige Daten wie Ihre IP-Adresse, Datum und Uhrzeit, um die Seite auszuliefern.</p>
+    <p><strong>Eigene Cookies:</strong> Diese Seite setzt selbst keine Cookies und erhebt keine Nutzerkonten.</p>
+    <p><strong>Vergleichsrechner und Partnerlinks:</strong> Die Tarifrechner stammen von CHECK24 (TARIF CHECK24 GmbH). Wenn Sie einen Rechner nutzen oder einem Partnerlink folgen, verarbeitet CHECK24 Ihre Eingaben und kann Cookies setzen, um eine Vermittlung zuzuordnen. Es gelten dann die Datenschutzhinweise von CHECK24.</p>
+    <p><strong>Ihre Rechte:</strong> Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Beschwerde bei einer Datenschutzaufsichtsbehörde.</p>
+  </div>
+</div></section>
+<footer>umzug-strom-gas.de · Informationen ohne Gewähr, keine Rechtsberatung · Quellen: EnWG § 41b, TKG § 60, Verbraucherzentrale</footer>
+
+</body>
+</html>
