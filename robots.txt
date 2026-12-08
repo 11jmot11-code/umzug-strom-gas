@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umzug-strom-gas.de/sitemap.xml
